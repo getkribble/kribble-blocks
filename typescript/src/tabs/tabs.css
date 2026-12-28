@@ -1,0 +1,11 @@
+.page .tabs { margin: 1em 0; }
+.page .tab-titles { display: flex; overflow-x: auto; }
+.page .tab-titles::after { content: ''; flex: 1; border-bottom: 1px solid var(--page-line); }
+.page .tab-titles button { padding: 0.55rem 1rem 0.6rem; border: 1px solid var(--page-line); border-left-width: 0; background: var(--page-soft); font-family: inherit; font-size: 0.85rem; font-weight: 500; color: var(--page-muted); cursor: pointer; white-space: nowrap; }
+.page .tab-titles button:first-child { border-left-width: 1px; border-top-left-radius: 0.5rem; }
+.page .tab-titles button:last-child { border-top-right-radius: 0.5rem; }
+.page .tab-titles button:hover { color: var(--page-text); }
+.page .tab-titles button[aria-selected='true'] { background: none; border-bottom-color: transparent; font-weight: 600; color: var(--page-text); }
+.page .tab { padding: 1em 1.25em; border: 1px solid var(--page-line); border-top: 0; border-radius: 0 0 0.5rem 0.5rem; }
+.page .tab[hidden] { display: none; }
+.page .tab > :last-child { margin-bottom: 0; }

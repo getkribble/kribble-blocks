@@ -1,0 +1,7 @@
+.page ol.steps { list-style: none; margin: 1em 0; padding: 0 0 0 0.7rem; counter-reset: step; }
+.page ol.steps > li { position: relative; margin: 0; padding: 0 0 1.5em 2rem; border-left: 2px solid var(--page-line); counter-increment: step; }
+.page ol.steps > li:last-child { padding-bottom: 0.25em; }
+.page ol.steps > li::before { content: counter(step); position: absolute; left: calc(-0.7rem - 1px); top: 0; width: 1.4rem; height: 1.4rem; border-radius: 50%; font-size: 0.7rem; line-height: 1.4rem; font-weight: 700; text-align: center; background: #44403c; color: #fafaf9; }
+.dark .page ol.steps > li::before { background: #d6d3d1; color: #1c1917; }
+.page ol.steps > li > :last-child { margin-bottom: 0; }
+.page .step-title { margin: 0 0 0.35em; font-weight: 600; line-height: 1.4rem; }

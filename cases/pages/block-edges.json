@@ -1,0 +1,211 @@
+{
+  "info": {
+    "title": "Where blocks begin and end",
+    "description": "A paragraph",
+    "order": null,
+    "links": [
+      "a.md"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Where blocks begin and end",
+        "id": "where-blocks-begin-and-end",
+        "line": 1
+      }
+    ],
+    "text": "Where blocks begin and end\n:::tabs\nInside.\n\nA list\nEnds the list\nA paragraph\nA quote\n:::tabs\n:::tabs in a quote is text"
+  },
+  "problems": [],
+  "syntaxRanges": [
+    {
+      "from": 0,
+      "to": 28,
+      "kind": "heading",
+      "level": 1
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "kind": "markup"
+    },
+    {
+      "from": 30,
+      "to": 53,
+      "kind": "code-block",
+      "name": "sh"
+    },
+    {
+      "from": 30,
+      "to": 31,
+      "kind": "item",
+      "level": 1
+    },
+    {
+      "from": 55,
+      "to": 98,
+      "kind": "block",
+      "name": "details",
+      "drawn": true
+    },
+    {
+      "from": 55,
+      "to": 86,
+      "kind": "block-open",
+      "name": "details",
+      "title": "After code in a list"
+    },
+    {
+      "from": 87,
+      "to": 94,
+      "kind": "paragraph"
+    },
+    {
+      "from": 95,
+      "to": 98,
+      "kind": "block-close"
+    },
+    {
+      "from": 147,
+      "to": 148,
+      "kind": "item",
+      "level": 1
+    },
+    {
+      "from": 149,
+      "to": 155,
+      "kind": "paragraph"
+    },
+    {
+      "from": 156,
+      "to": 192,
+      "kind": "block",
+      "name": "cards",
+      "drawn": true
+    },
+    {
+      "from": 156,
+      "to": 164,
+      "kind": "block-open",
+      "name": "cards"
+    },
+    {
+      "from": 165,
+      "to": 166,
+      "kind": "item",
+      "level": 1
+    },
+    {
+      "from": 167,
+      "to": 188,
+      "kind": "paragraph"
+    },
+    {
+      "from": 167,
+      "to": 188,
+      "kind": "link",
+      "name": "a.md"
+    },
+    {
+      "from": 167,
+      "to": 168,
+      "kind": "markup"
+    },
+    {
+      "from": 168,
+      "to": 181,
+      "kind": "link-text"
+    },
+    {
+      "from": 181,
+      "to": 188,
+      "kind": "markup"
+    },
+    {
+      "from": 189,
+      "to": 192,
+      "kind": "block-close"
+    },
+    {
+      "from": 194,
+      "to": 205,
+      "kind": "paragraph"
+    },
+    {
+      "from": 206,
+      "to": 245,
+      "kind": "block",
+      "name": "details",
+      "drawn": true
+    },
+    {
+      "from": 206,
+      "to": 231,
+      "kind": "block-open",
+      "name": "details",
+      "title": "That ends here"
+    },
+    {
+      "from": 232,
+      "to": 241,
+      "kind": "quote"
+    },
+    {
+      "from": 232,
+      "to": 234,
+      "kind": "markup"
+    },
+    {
+      "from": 234,
+      "to": 241,
+      "kind": "paragraph"
+    },
+    {
+      "from": 242,
+      "to": 245,
+      "kind": "block-close"
+    },
+    {
+      "from": 247,
+      "to": 262,
+      "kind": "code-block"
+    },
+    {
+      "from": 264,
+      "to": 294,
+      "kind": "quote"
+    },
+    {
+      "from": 264,
+      "to": 266,
+      "kind": "markup"
+    },
+    {
+      "from": 266,
+      "to": 294,
+      "kind": "paragraph"
+    },
+    {
+      "from": 273,
+      "to": 276,
+      "kind": "line-wrap"
+    },
+    {
+      "from": 274,
+      "to": 276,
+      "kind": "markup"
+    }
+  ],
+  "codeColours": [
+    {
+      "from": 40,
+      "to": 42,
+      "class": "code-function"
+    },
+    {
+      "from": 42,
+      "to": 47,
+      "class": "code-string"
+    }
+  ]
+}

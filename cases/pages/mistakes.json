@@ -1,0 +1,133 @@
+{
+  "info": {
+    "title": "mistakes",
+    "description": "A stray closing line comes first.",
+    "order": null,
+    "links": [],
+    "headings": [],
+    "text": "A stray closing line comes first.\nAn unknown block shows its content.\nNot a list.\nNever closed\nbar\nA: q",
+    "other": {
+      "title": "Mistakes"
+    }
+  },
+  "problems": [
+    {
+      "line": 4,
+      "message": "Start the page with its name, such as # Backup policy."
+    },
+    {
+      "line": 6,
+      "message": "There is no open block for this ::: to close."
+    },
+    {
+      "line": 8,
+      "message": "There is no block called “tab”. The blocks are tabs, steps, cards and details."
+    },
+    {
+      "line": 12,
+      "message": "Cards are a list with a link in each item."
+    },
+    {
+      "line": 16,
+      "message": "This block is never closed. Add a line with ::: where it ends."
+    },
+    {
+      "line": 21,
+      "message": "Chart: \"q\" isn't a number"
+    }
+  ],
+  "syntaxRanges": [
+    {
+      "from": 0,
+      "to": 23,
+      "kind": "settings"
+    },
+    {
+      "from": 24,
+      "to": 57,
+      "kind": "paragraph"
+    },
+    {
+      "from": 64,
+      "to": 110,
+      "kind": "block",
+      "name": "tab"
+    },
+    {
+      "from": 64,
+      "to": 70,
+      "kind": "block-open",
+      "name": "tab"
+    },
+    {
+      "from": 71,
+      "to": 106,
+      "kind": "paragraph"
+    },
+    {
+      "from": 107,
+      "to": 110,
+      "kind": "block-close"
+    },
+    {
+      "from": 112,
+      "to": 136,
+      "kind": "block",
+      "name": "cards",
+      "drawn": true
+    },
+    {
+      "from": 112,
+      "to": 120,
+      "kind": "block-open",
+      "name": "cards"
+    },
+    {
+      "from": 121,
+      "to": 132,
+      "kind": "paragraph"
+    },
+    {
+      "from": 133,
+      "to": 136,
+      "kind": "block-close"
+    },
+    {
+      "from": 138,
+      "to": 187,
+      "kind": "block",
+      "name": "steps"
+    },
+    {
+      "from": 138,
+      "to": 146,
+      "kind": "block-open",
+      "name": "steps"
+    },
+    {
+      "from": 147,
+      "to": 163,
+      "kind": "part",
+      "level": 3
+    },
+    {
+      "from": 147,
+      "to": 151,
+      "kind": "markup"
+    },
+    {
+      "from": 165,
+      "to": 186,
+      "kind": "drawing",
+      "name": "chart",
+      "drawn": true
+    }
+  ],
+  "codeColours": [
+    {
+      "from": 174,
+      "to": 177,
+      "class": "code-keyword"
+    }
+  ]
+}

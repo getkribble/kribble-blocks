@@ -1,0 +1,4 @@
+.page .file-tree { margin: 1em 0; padding: 0.6em 1em; border: 1px solid var(--page-line); border-radius: 0.5rem; font: 0.82em/1.8 var(--page-mono); }
+.page .file-tree > div { padding-left: calc(var(--depth) * 1.4em); }
+.page .file-tree .folder { font-weight: 600; }
+.page .file-tree .folder::after { content: '/'; color: var(--page-muted); }

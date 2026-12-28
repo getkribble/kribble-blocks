@@ -1,0 +1,31 @@
+{
+  "name": "@kribble/blocks",
+  "version": "0.1.0",
+  "description": "Blocks for @kribble/engine: tabs, steps, cards, details, file trees, diagrams and charts.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/getkribble/kribble-blocks.git", "directory": "typescript" },
+  "type": "module",
+  "sideEffects": ["*.css"],
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./page-ui": { "types": "./dist/page-ui/index.d.ts", "default": "./dist/page-ui/index.js" },
+    "./page-ui/blocks.css": "./src/page-ui/blocks.css",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "src/**/*.css"],
+  "scripts": {
+    "build": "node -e \"fs.rmSync('dist', { recursive: true, force: true })\" && tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch",
+    "test": "tsc && vitest run",
+    "prepack": "pnpm build"
+  },
+  "dependencies": {
+    "@kribble/diagrams": "link:../../kribble-diagrams/typescript",
+    "@kribble/engine": "link:../../kribble-engine/typescript"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

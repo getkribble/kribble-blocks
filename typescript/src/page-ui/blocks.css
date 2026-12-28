@@ -1,0 +1,5 @@
+/* It comes after the engine's page.css, which has the variables, and the look of cards and drawings. */
+@import '../tabs/tabs.css';
+@import '../steps/steps.css';
+@import '../details/details.css';
+@import '../file-tree/file-tree.css';

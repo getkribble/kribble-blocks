@@ -1,0 +1,300 @@
+{
+  "info": {
+    "title": "Blocks",
+    "description": "",
+    "order": null,
+    "links": [
+      "_assets/quests.png",
+      "quests.md"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Blocks",
+        "id": "blocks",
+        "line": 1
+      }
+    ],
+    "text": "Blocks\nmacOS\nUse brew.\nSmaller headings are content\nWindows\nUse the installer.\nInstall\nRun it.\nNested content.\nConfigure\nDone.\nQuests: Set up your first quest Quest board\nWebsite\nThis can't be undone."
+  },
+  "problems": [],
+  "syntaxRanges": [
+    {
+      "from": 0,
+      "to": 8,
+      "kind": "heading",
+      "level": 1
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "kind": "markup"
+    },
+    {
+      "from": 10,
+      "to": 108,
+      "kind": "block",
+      "name": "tabs",
+      "drawn": true
+    },
+    {
+      "from": 10,
+      "to": 17,
+      "kind": "block-open",
+      "name": "tabs"
+    },
+    {
+      "from": 18,
+      "to": 27,
+      "kind": "part",
+      "level": 3
+    },
+    {
+      "from": 18,
+      "to": 22,
+      "kind": "markup"
+    },
+    {
+      "from": 28,
+      "to": 37,
+      "kind": "paragraph"
+    },
+    {
+      "from": 39,
+      "to": 72,
+      "kind": "heading",
+      "level": 4
+    },
+    {
+      "from": 39,
+      "to": 44,
+      "kind": "markup"
+    },
+    {
+      "from": 74,
+      "to": 85,
+      "kind": "part",
+      "level": 3
+    },
+    {
+      "from": 74,
+      "to": 78,
+      "kind": "markup"
+    },
+    {
+      "from": 86,
+      "to": 104,
+      "kind": "paragraph"
+    },
+    {
+      "from": 105,
+      "to": 108,
+      "kind": "block-close"
+    },
+    {
+      "from": 110,
+      "to": 215,
+      "kind": "block",
+      "name": "steps",
+      "drawn": true
+    },
+    {
+      "from": 110,
+      "to": 118,
+      "kind": "block-open",
+      "name": "steps"
+    },
+    {
+      "from": 119,
+      "to": 130,
+      "kind": "part",
+      "level": 3
+    },
+    {
+      "from": 119,
+      "to": 123,
+      "kind": "markup"
+    },
+    {
+      "from": 131,
+      "to": 138,
+      "kind": "paragraph"
+    },
+    {
+      "from": 140,
+      "to": 190,
+      "kind": "block",
+      "name": "details",
+      "drawn": true
+    },
+    {
+      "from": 140,
+      "to": 166,
+      "kind": "block-open",
+      "name": "details",
+      "title": "More about this"
+    },
+    {
+      "from": 167,
+      "to": 186,
+      "kind": "paragraph"
+    },
+    {
+      "from": 174,
+      "to": 185,
+      "kind": "bold"
+    },
+    {
+      "from": 174,
+      "to": 176,
+      "kind": "markup"
+    },
+    {
+      "from": 183,
+      "to": 185,
+      "kind": "markup"
+    },
+    {
+      "from": 187,
+      "to": 190,
+      "kind": "block-close"
+    },
+    {
+      "from": 192,
+      "to": 205,
+      "kind": "part",
+      "level": 3
+    },
+    {
+      "from": 192,
+      "to": 196,
+      "kind": "markup"
+    },
+    {
+      "from": 206,
+      "to": 211,
+      "kind": "paragraph"
+    },
+    {
+      "from": 212,
+      "to": 215,
+      "kind": "block-close"
+    },
+    {
+      "from": 217,
+      "to": 346,
+      "kind": "block",
+      "name": "cards",
+      "drawn": true
+    },
+    {
+      "from": 217,
+      "to": 225,
+      "kind": "block-open",
+      "name": "cards"
+    },
+    {
+      "from": 226,
+      "to": 227,
+      "kind": "item",
+      "level": 1
+    },
+    {
+      "from": 228,
+      "to": 309,
+      "kind": "paragraph"
+    },
+    {
+      "from": 228,
+      "to": 247,
+      "kind": "link",
+      "name": "quests.md"
+    },
+    {
+      "from": 228,
+      "to": 229,
+      "kind": "markup"
+    },
+    {
+      "from": 229,
+      "to": 235,
+      "kind": "link-text"
+    },
+    {
+      "from": 235,
+      "to": 247,
+      "kind": "markup"
+    },
+    {
+      "from": 272,
+      "to": 275,
+      "kind": "line-wrap"
+    },
+    {
+      "from": 275,
+      "to": 309,
+      "kind": "image",
+      "name": "_assets/quests.png",
+      "title": "Quest board"
+    },
+    {
+      "from": 310,
+      "to": 311,
+      "kind": "item",
+      "level": 1
+    },
+    {
+      "from": 312,
+      "to": 342,
+      "kind": "paragraph"
+    },
+    {
+      "from": 312,
+      "to": 342,
+      "kind": "link",
+      "name": "https://example.com"
+    },
+    {
+      "from": 312,
+      "to": 313,
+      "kind": "markup"
+    },
+    {
+      "from": 313,
+      "to": 320,
+      "kind": "link-text"
+    },
+    {
+      "from": 320,
+      "to": 342,
+      "kind": "markup"
+    },
+    {
+      "from": 343,
+      "to": 346,
+      "kind": "block-close"
+    },
+    {
+      "from": 348,
+      "to": 384,
+      "kind": "callout",
+      "name": "warning"
+    },
+    {
+      "from": 348,
+      "to": 350,
+      "kind": "markup"
+    },
+    {
+      "from": 361,
+      "to": 363,
+      "kind": "markup"
+    },
+    {
+      "from": 363,
+      "to": 384,
+      "kind": "paragraph"
+    }
+  ],
+  "codeColours": []
+}
