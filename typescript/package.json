@@ -20,8 +20,8 @@
     "prepack": "pnpm build"
   },
   "dependencies": {
-    "@kribble/diagrams": "link:../../kribble-diagrams/typescript",
-    "@kribble/engine": "link:../../kribble-engine/typescript"
+    "@kribble/diagrams": "^0.1.0",
+    "@kribble/engine": "^0.1.0"
   },
   "devDependencies": {
     "@types/node": "^26.0.0",
